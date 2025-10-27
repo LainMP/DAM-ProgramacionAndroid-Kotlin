@@ -1,0 +1,11 @@
+# Archivos específicos del IDE (Android Studio)
+.idea/
+.gradle/
+*.iml
+local.properties
+
+# Carpetas de compilación (¡Las más importantes!)
+build/
+
+# Archivos de captura (si usas el profiler)
+*.hprof
